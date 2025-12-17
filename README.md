@@ -294,3 +294,6 @@ firewall-cmd --zone=public --add-port=2333/tcp --permanent
 reboot
 
 等待1分钟左右，端口已开放，SSR可以连接
+
+
+sed -i "s/collections.MutableMapping/collections.abc.MutableMapping/g" /usr/local/shadowsocksr/shadowsocks/lru_cache.py
